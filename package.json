@@ -1,0 +1,16 @@
+{
+  "name": "cluster_node",
+  "version": "1.0.0",
+  "description": "A clustered Express server that scales across CPU cores using Node.js cluster.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Rukwith Reddy",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
